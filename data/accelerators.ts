@@ -55,9 +55,9 @@ export interface AcceleratorsData {
 export const accelerators: AcceleratorsData = {
   "org": "Royal Cyber",
   "title": "Royal Cyber Accelerators",
-  "heading": "Four Accelerators, Built for Customer Value",
-  "intro": "Each accelerator extends Optimizely with applied AI, analytics and automation — and answers a real customer pain. Built and proven by the Royal Cyber Optimizely Center of Excellence, they shorten time-to-value across B2B commerce, content management, analytics and digital asset management.",
-  "generated": "Jun 22, 2026",
+  "heading": "Five Accelerators, Built for Customer Value",
+  "intro": "Each accelerator extends Optimizely with applied AI, analytics, automation and personalization — and answers a real customer pain. Built and proven by the Royal Cyber Optimizely Center of Excellence, they shorten time-to-value across B2B commerce, content management, analytics, digital asset management and retail personalization.",
+  "generated": "Nov 29, 2026",
   "items": [
     {
       "n": "01",
@@ -258,6 +258,63 @@ export const accelerators: AcceleratorsData = {
       ],
       "valueOptimizely": "Accelerates DAM adoption and time-to-value, supporting attach and renewal.",
       "valueRoyalCyber": "Migration and onboarding plus ongoing taxonomy and governance services."
+    },
+    {
+      "n": "05",
+      "slug": "loyalty-tier-homepage-personalization",
+      "name": "Loyalty-Tier Homepage Personalization",
+      "category": "Retail Commerce · Personalization",
+      "tagline": "One homepage, every loyalty tier served its own message",
+      "maturity": "Proven POC",
+      "customerValue": "Loyal members see their own homepage the moment they sign in, and campaigns go live in hours, not sprints.",
+      "overview": "On most Salesforce Commerce Cloud sites, the homepage doesn't change when a loyal customer signs in: Gold and Platinum members get the same hero as an anonymous visitor, and every new campaign means another page build and another dev ticket. Royal Cyber's accelerator runs every campaign on one Optimizely homepage template. A real Salesforce sign-in picks Public, Silver, Gold or Platinum content on the server before the page is sent, ad and email interest carries through to the homepage, and Marketing owns the copy in Optimizely. In the POC it passed 12 of 12 content checks, a 600-case regression and 30 of 30 journey tests on real SFCC accounts, with content lookups as fast as 43 ms.",
+      "benefits": [
+        {
+          "title": "One Template, Every Campaign",
+          "text": "Washer, TV, laundry and living-room promotions all share one Optimizely homepage layout — new campaigns are content entries, not page builds."
+        },
+        {
+          "title": "A Message for Every Tier",
+          "text": "Public, Silver, Gold and Platinum content is chosen on the server before the page is sent, so there's no flicker and no wrong banner first."
+        },
+        {
+          "title": "Ad & Email Interest Carries Through",
+          "text": "40 interest personas × 5 creative themes = 200 combinations mapped onto the same homepage template."
+        },
+        {
+          "title": "Marketing Owns the Copy",
+          "text": "Edit one headline in Optimizely and publish; pricing, images and links stay locked, and drafts stay hidden from real customers."
+        }
+      ],
+      "technical": [
+        "Server-side content selection from the utm tag plus the shopper's Salesforce sign-in and loyalty tier — matching content in the first HTML",
+        "Optimizely campaign template with separate Public, Silver, Gold and Platinum experiences; only headline, text, banner, button and destination change",
+        "Three delivery paths on one content ID: Optimizely template (685 ms), published JSON (70 ms), MongoDB snapshot (43 ms)",
+        "ImageKit DAM for approved, hosted campaign banners",
+        "Optimizely Web runs in the background for audience matching and measurement — never swaps the hero after render, so no flicker or hydration errors",
+        "Tier can't be forced through the URL; signing out returns the public message",
+        "Validated: 12/12 content-selection checks, 600-case regression on the 200 interest mappings, 30/30 HTTP journeys on real SFCC accounts; publish verified across Optimizely, JSON and MongoDB in 113 s"
+      ],
+      "challenge": {
+        "title": "Loyal Customers See the Anonymous Page",
+        "text": "Platinum members get the same hero as a first-time visitor, every campaign is a new build and dev ticket, client-side swaps cause flicker, and Marketing waits on developers to change one headline."
+      },
+      "resolves": [
+        "One template carries every campaign, so new promotions need no new page builds or QA cycles.",
+        "Tier content is selected on the server before HTML is sent, protecting Core Web Vitals and SEO.",
+        "Interest (from the ad or email tag) and loyalty tier (from the account) are kept as separate signals, so targeting rules don't collide.",
+        "Marketing edits copy with prices, images and links locked; drafts stay hidden and every channel is checked against one content ID."
+      ],
+      "idealCustomer": "Retailers on Salesforce Commerce Cloud with a tiered loyalty programme and frequent campaigns, who want loyalty-aware homepages without a new build for every promotion.",
+      "signals": [
+        "Tiered loyalty programme (e.g. Silver, Gold, Platinum)",
+        "Same homepage for members and anonymous visitors",
+        "Every campaign needs a page build and a dev ticket",
+        "Client-side personalization causing flicker or Core Web Vitals issues",
+        "Paid and email traffic landing on a generic homepage"
+      ],
+      "valueOptimizely": "Puts Optimizely CMS and Web Experimentation at the centre of retail homepage personalization on Salesforce Commerce Cloud, opening a new storefront use case.",
+      "valueRoyalCyber": "Optimizely Silver Solution Partner with in-house commerce engineers: an 8-minute walkthrough on a 30-minute call, a fit check against the customer's tiers and top campaigns, then a one-campaign pilot measured against an A/B holdback."
     }
   ]
 }
