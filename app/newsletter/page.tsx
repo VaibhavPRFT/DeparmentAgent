@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { accelerators } from "@/data/accelerators";
 import { report, type FlagKind } from "@/data/report";
 
 export const metadata: Metadata = {
@@ -71,6 +73,10 @@ const TH = "px-3 py-2.5 text-left text-xs font-semibold uppercase tracking-wide 
 const TD = "border-b border-opti-line px-3 py-2.5 align-top";
 
 export default function ReportPage() {
+  const spotlight = accelerators.items.find(
+    (a) => a.slug === report.newAccelerator,
+  );
+
   return (
     <div className="bg-gradient-to-b from-[#eef7f1] to-white">
       <div className="mx-auto max-w-5xl px-6 py-10 text-opti-ink">
@@ -96,6 +102,45 @@ export default function ReportPage() {
             ))}
           </div>
         </header>
+
+        {spotlight ? (
+          <section className="mb-9 rounded-2xl border border-opti-line bg-opti-navy p-6">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-xs font-bold uppercase tracking-[0.14em] text-opti-teal">
+                New Royal Cyber Accelerator
+              </span>
+              <span className="rounded-full border border-opti-line bg-white px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-opti-teal">
+                {spotlight.maturity}
+              </span>
+            </div>
+            <h2 className="mt-2 text-[21px] font-bold">{spotlight.name}</h2>
+            <p className="mt-0.5 text-[14px] font-medium text-rc-accent">
+              {spotlight.tagline}
+            </p>
+            <p className="mt-2.5 max-w-3xl text-[13.5px] text-opti-muted">
+              {spotlight.overview}
+            </p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2">
+              {spotlight.benefits.map((b) => (
+                <div
+                  key={b.title}
+                  className="rounded-xl border border-opti-line bg-white p-3.5"
+                >
+                  <h3 className="text-[13.5px] font-semibold">{b.title}</h3>
+                  <p className="mt-0.5 text-[12.5px] text-opti-muted">
+                    {b.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+            <Link
+              href={`/accelerators/${spotlight.slug}`}
+              className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-[#0d3b24] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#15633c]"
+            >
+              View accelerator <span>→</span>
+            </Link>
+          </section>
+        ) : null}
 
         <Section
           n="01"

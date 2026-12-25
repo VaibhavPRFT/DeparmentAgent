@@ -14,6 +14,10 @@ export default function HomePage() {
     0,
   );
 
+  const platformAreas = new Set(
+    accelerators.items.map((a) => a.category.split(" · ")[0]),
+  ).size;
+
   const currentProjects = projectsData.projects.filter(
     (p) => p.status === "current",
   );
@@ -165,7 +169,7 @@ export default function HomePage() {
               <b className="text-opti-ink">{totalBenefits}</b> customer benefits
             </span>
             <span>
-              <b className="text-opti-ink">4</b> platform areas
+              <b className="text-opti-ink">{platformAreas}</b> platform areas
             </span>
           </div>
 
@@ -182,6 +186,11 @@ export default function HomePage() {
                   <span className="rounded-full bg-opti-chip px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-opti-teal">
                     {a.maturity}
                   </span>
+                  {a.slug === report.newAccelerator ? (
+                    <span className="rounded-full bg-rc-accent px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-white">
+                      New
+                    </span>
+                  ) : null}
                 </div>
                 <h3 className="mt-2.5 text-[15px] font-semibold leading-snug">
                   {a.name}

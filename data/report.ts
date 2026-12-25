@@ -76,6 +76,7 @@ export interface Report {
   title: string;
   generated: string;
   sub: string;
+  newAccelerator?: string; // slug from data/accelerators.ts — drives the newsletter spotlight and "New" badges
   tags: { label: string; hot?: boolean }[];
   trends: Trend[];
   releases: ReleaseUpdate[];
@@ -95,6 +96,7 @@ export const report: Report = {
   "title": "Optimizely Trend and Content Opportunities",
   "generated": "November 29, 2026",
   "sub": "A weekly, evidence-led scan of Optimizely product signals, releases, events, and the content angles worth acting on — for content marketers, DevRel leads, solution architects, and product marketers.",
+  "newAccelerator": "2d-configurator",
   "tags": [
     {
       "label": "Action required: Web Experimentation security incident (Nov 16) — review Project JavaScript, roles and CSP on every client project; Optimizely's public account published Nov 25",
@@ -591,6 +593,13 @@ export const report: Report = {
       "audience": "Digital leaders, prospects",
       "engagement": 7,
       "uniqueness": 6
+    },
+    {
+      "title": "See it before you order it: 2D product configuration on Configured Commerce",
+      "why": "Introduce the new Royal Cyber 2D Configurator accelerator (proven POC): dimensions and parts, colors and materials, and text or logo decoration on a 2D preview. Pair with a short screen recording.",
+      "audience": "Manufacturers, distributors, B2B commerce leaders",
+      "engagement": 7,
+      "uniqueness": 7
     }
   ],
   "competitive": [

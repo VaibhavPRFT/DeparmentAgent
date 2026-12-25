@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { accelerators } from "@/data/accelerators";
+import { report } from "@/data/report";
 
 export const metadata: Metadata = {
   title: "Royal Cyber Accelerators — Optimizely Center of Excellence",
@@ -46,6 +47,11 @@ export default function AcceleratorsPage() {
                     <span className="rounded-full border border-opti-line bg-opti-chip px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-opti-teal">
                       {a.maturity}
                     </span>
+                    {a.slug === report.newAccelerator ? (
+                      <span className="rounded-full bg-rc-accent px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-white">
+                        New
+                      </span>
+                    ) : null}
                     {a.video ? (
                       <span className="rounded-full border border-[#d8c9f2] bg-[#efe9fb] px-2 py-0.5 text-[10.5px] font-semibold uppercase tracking-wide text-[#5b2bb5]">
                         ▶ Video

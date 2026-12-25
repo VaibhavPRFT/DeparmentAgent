@@ -55,9 +55,9 @@ export interface AcceleratorsData {
 export const accelerators: AcceleratorsData = {
   "org": "Royal Cyber",
   "title": "Royal Cyber Accelerators",
-  "heading": "Five Accelerators, Built for Customer Value",
-  "intro": "Each accelerator extends Optimizely with applied AI, analytics, automation and personalization — and answers a real customer pain. Built and proven by the Royal Cyber Optimizely Center of Excellence, they shorten time-to-value across B2B commerce, content management, analytics, digital asset management and retail personalization.",
-  "generated": "Nov 29, 2026",
+  "heading": "Six Accelerators, Built for Customer Value",
+  "intro": "Each accelerator extends Optimizely with applied AI, analytics, automation, personalization and visual product configuration — and answers a real customer pain. Built and proven by the Royal Cyber Optimizely Center of Excellence, they shorten time-to-value across B2B commerce, content management, analytics, digital asset management, retail personalization and product configuration.",
+  "generated": "Dec 25, 2026",
   "items": [
     {
       "n": "01",
@@ -315,6 +315,59 @@ export const accelerators: AcceleratorsData = {
       ],
       "valueOptimizely": "Puts Optimizely CMS and Web Experimentation at the centre of retail homepage personalization on Salesforce Commerce Cloud, opening a new storefront use case.",
       "valueRoyalCyber": "Optimizely Silver Solution Partner with in-house commerce engineers: an 8-minute walkthrough on a 30-minute call, a fit check against the customer's tiers and top campaigns, then a one-campaign pilot measured against an A/B holdback."
+    },
+    {
+      "n": "06",
+      "slug": "2d-configurator",
+      "name": "2D Configurator",
+      "category": "B2B Commerce · Product Configuration",
+      "tagline": "Configure, color and decorate products on a live 2D preview",
+      "maturity": "Proven POC",
+      "customerValue": "Buyers see what they are ordering before they order it.",
+      "overview": "The 2D Configurator brings visual product configuration to Optimizely Configured Commerce. Buyers choose dimensions and parts, pick colors and materials, and add text, logos or artwork, with a flat 2D preview that reflects their choices — so made-to-order products can be specified online instead of over email.",
+      "benefits": [
+        {
+          "title": "Decorate Products",
+          "text": "Add text, logos or artwork and see them placed on the product."
+        },
+        {
+          "title": "Colors & Materials",
+          "text": "The product image updates as options are chosen."
+        },
+        {
+          "title": "Dimensions & Parts",
+          "text": "Rules guide buyers to valid sizes and components, shown as a 2D drawing."
+        },
+        {
+          "title": "Clearer Specifications",
+          "text": "Buyers review their choices visually before they commit."
+        }
+      ],
+      "technical": [
+        "Built for Optimizely Configured Commerce",
+        "2D product preview that updates with each selection",
+        "Rule-based dimension and component options",
+        "Text, logo and artwork decoration on the product image"
+      ],
+      "challenge": {
+        "title": "Custom Products Are Hard to Buy Online",
+        "text": "Static images and long option lists don't show what a configured product will look like, so buyers fall back on emails, calls and repeated proofs."
+      },
+      "resolves": [
+        "A visual preview replaces guesswork from static images and option lists.",
+        "Configuration rules steer buyers away from invalid combinations.",
+        "Colors, materials and decoration are chosen in one guided flow.",
+        "Buyers specify the product themselves, reducing back-and-forth."
+      ],
+      "idealCustomer": "Manufacturers and distributors on Configured Commerce selling made-to-order, configurable or decorated products that are still specified by phone, email or PDF.",
+      "signals": [
+        "Made-to-order or configurable products",
+        "Logo, text or artwork personalization",
+        "Many color, material or size options",
+        "Custom orders handled by phone, email or PDF"
+      ],
+      "valueOptimizely": "Extends Configured Commerce to visually configured and decorated products, opening more made-to-order use cases.",
+      "valueRoyalCyber": "Pilot engagements on a chosen product line, followed by rollout, rule setup and catalog onboarding services."
     }
   ]
 }
