@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { accelerators } from "@/data/accelerators";
 import { report } from "@/data/report";
+import { lastUpdated } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Royal Cyber Accelerators — Optimizely Center of Excellence",
@@ -24,7 +25,7 @@ export default function AcceleratorsPage() {
             {accelerators.heading}
           </p>
           <p className="mt-2.5 max-w-3xl text-sm text-opti-muted">
-            {accelerators.intro} · Updated {accelerators.generated}
+            {accelerators.intro} · Last updated: {lastUpdated}
           </p>
         </header>
 

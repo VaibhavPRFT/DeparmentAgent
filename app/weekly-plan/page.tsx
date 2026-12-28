@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { weeklyPlan } from "@/data/weeklyPlan";
+import { lastUpdated } from "@/data/site";
 import WeeklyPlanTabs from "@/components/WeeklyPlanTabs";
 
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ export default function WeeklyPlanPage() {
           {weeklyPlan.org} — Optimizely Weekly Plan
         </h1>
         <p className="mt-1 text-sm text-[#5a6b82]">
-          Generated: {weeklyPlan.generated} · {weeklyPlan.weeks.length} week(s)
+          Last updated: {lastUpdated} · Plan generated: {weeklyPlan.generated} · {weeklyPlan.weeks.length} week(s)
         </p>
       </div>
       <WeeklyPlanTabs plan={weeklyPlan} />

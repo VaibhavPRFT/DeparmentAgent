@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { caseStudies } from "@/data/caseStudies";
+import { lastUpdated } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Optimizely Customer Case Studies — Royal Cyber",
@@ -23,7 +24,7 @@ export default function CaseStudyPage() {
             {caseStudies.heading}
           </p>
           <p className="mt-2.5 max-w-3xl text-sm text-opti-muted">
-            {caseStudies.intro} · Updated {caseStudies.generated}
+            {caseStudies.intro} · Last updated: {lastUpdated}
           </p>
 
           <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { accelerators } from "@/data/accelerators";
+import { lastUpdated } from "@/data/site";
 import { report, type FlagKind } from "@/data/report";
 
 export const metadata: Metadata = {
@@ -85,7 +86,8 @@ export default function ReportPage() {
             {report.title}
           </h1>
           <p className="mt-1.5 text-sm text-opti-muted">
-            {report.sub} · Generated {report.generated}
+            {report.sub} · Last updated: {lastUpdated} · News as of{" "}
+            {report.generated}
           </p>
           <div className="mt-3.5 flex flex-wrap gap-2">
             {report.tags.map((t, i) => (

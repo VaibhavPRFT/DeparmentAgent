@@ -19,8 +19,9 @@ export interface AccelChallenge {
 }
 
 export interface AccelVideo {
-  url: string;
+  url: string;          // YouTube link, or a file in /public such as "/videos/demo.mp4"
   title?: string;
+  poster?: string;      // preview image for hosted files
 }
 
 export interface Accelerator {
@@ -57,7 +58,7 @@ export const accelerators: AcceleratorsData = {
   "title": "Royal Cyber Accelerators",
   "heading": "Six Accelerators, Built for Customer Value",
   "intro": "Each accelerator extends Optimizely with applied AI, analytics, automation, personalization and visual product configuration — and answers a real customer pain. Built and proven by the Royal Cyber Optimizely Center of Excellence, they shorten time-to-value across B2B commerce, content management, analytics, digital asset management, retail personalization and product configuration.",
-  "generated": "Dec 25, 2026",
+  "generated": "Dec 29, 2026",
   "items": [
     {
       "n": "01",
@@ -367,7 +368,12 @@ export const accelerators: AcceleratorsData = {
         "Custom orders handled by phone, email or PDF"
       ],
       "valueOptimizely": "Extends Configured Commerce to visually configured and decorated products, opening more made-to-order use cases.",
-      "valueRoyalCyber": "Pilot engagements on a chosen product line, followed by rollout, rule setup and catalog onboarding services."
+      "valueRoyalCyber": "Pilot engagements on a chosen product line, followed by rollout, rule setup and catalog onboarding services.",
+      "video": {
+        "url": "/videos/2d-configurator-demo.mp4",
+        "title": "2D Configurator: product personalization demo",
+        "poster": "/videos/2d-configurator-demo-poster.jpg"
+      }
     }
   ]
 }

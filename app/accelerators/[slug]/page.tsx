@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { accelerators } from "@/data/accelerators";
+import { lastUpdated } from "@/data/site";
 import AcceleratorDetail from "@/components/AcceleratorDetail";
 
 export function generateStaticParams() {
@@ -44,7 +45,8 @@ export default function AcceleratorDetailPage({
           </Link>
           <span className="text-opti-muted">
             Accelerator {a.n} of{" "}
-            {String(accelerators.items.length).padStart(2, "0")}
+            {String(accelerators.items.length).padStart(2, "0")} · Last updated:{" "}
+            {lastUpdated}
           </span>
         </div>
 

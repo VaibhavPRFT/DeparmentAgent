@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { projectsData } from "@/data/projects";
+import { lastUpdated } from "@/data/site";
 import ProjectsExplorer from "@/components/ProjectsExplorer";
 
 export const metadata: Metadata = {
@@ -30,8 +31,8 @@ export default function ProjectsPage() {
             <b className="text-opti-ink">Group by</b> view to see team members
             by project, project manager, account manager or delivery manager,
             and click any bar to filter. Currently showing {current.length}{" "}
-            running projects across {people} people · Updated{" "}
-            {projectsData.generated}.
+            running projects across {people} people · Last updated:{" "}
+            {lastUpdated}.
           </p>
         </header>
 

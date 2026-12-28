@@ -11,6 +11,10 @@ function youTubeId(url: string): string | null {
   return m ? m[1] : null;
 }
 
+function isVideoFile(url: string): boolean {
+  return /\.(mp4|webm)(\?.*)?$/i.test(url);
+}
+
 function VideoSection({ video }: { video?: Accelerator["video"] }) {
   const id = video?.url ? youTubeId(video.url) : null;
   return (
@@ -41,6 +45,23 @@ function VideoSection({ video }: { video?: Accelerator["video"] }) {
           >
             Watch on YouTube →
           </a>
+        </div>
+      ) : video?.url && isVideoFile(video.url) ? (
+        <div className="mt-3">
+          {video.title ? (
+            <p className="mb-2 text-[14px] font-semibold text-opti-ink">
+              {video.title}
+            </p>
+          ) : null}
+          <video
+            className="aspect-video w-full rounded-xl border border-opti-line bg-black"
+            src={video.url}
+            poster={video.poster}
+            title={video.title ?? "Accelerator video"}
+            controls
+            playsInline
+            preload="none"
+          />
         </div>
       ) : (
         <div className="mt-3 flex flex-col items-center justify-center rounded-xl border border-dashed border-opti-line bg-opti-chip px-6 py-10 text-center">

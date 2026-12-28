@@ -3,6 +3,7 @@ import { report } from "@/data/report";
 import { quarterlyPlan } from "@/data/quarterlyPlan";
 import { accelerators } from "@/data/accelerators";
 import { projectsData } from "@/data/projects";
+import { lastUpdated } from "@/data/site";
 
 export default function HomePage() {
   const totalInitiatives = quarterlyPlan.quarters.reduce(
@@ -43,6 +44,9 @@ export default function HomePage() {
           Department Agent&apos;s trend &amp; content sweep, the quarterly
           roadmap, the Royal Cyber accelerators, and the live project teams.
           Pick a card to dive in.
+        </p>
+        <p className="mt-2 text-sm text-[#5a6b82]">
+          Last updated: <b className="text-[#1c2733]">{lastUpdated}</b>
         </p>
       </section>
 
@@ -260,7 +264,7 @@ export default function HomePage() {
           Latest sweep
         </h3>
         <p className="mt-2 text-sm text-[#5a6b82]">
-          Newsletter generated{" "}
+          Newsletter news as of{" "}
           <b className="text-[#1c2733]">{report.generated}</b> · Quarterly plan{" "}
           <b className="text-[#1c2733]">{quarterlyPlan.generated}</b>.
         </p>

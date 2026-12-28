@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { quarterlyPlan } from "@/data/quarterlyPlan";
+import { lastUpdated } from "@/data/site";
 import QuarterlyPlanTabs from "@/components/QuarterlyPlanTabs";
 
 export const metadata: Metadata = {
@@ -14,7 +15,7 @@ export default function QuarterlyPlanPage() {
           {quarterlyPlan.org} — Optimizely Quarterly Plan
         </h1>
         <p className="mt-1 text-sm text-[#5a6b82]">
-          Generated: {quarterlyPlan.generated} · {quarterlyPlan.fiscalNote}
+          Last updated: {lastUpdated} · Plan generated: {quarterlyPlan.generated} · {quarterlyPlan.fiscalNote}
         </p>
       </div>
       <QuarterlyPlanTabs plan={quarterlyPlan} />
